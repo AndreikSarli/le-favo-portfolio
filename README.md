@@ -12,7 +12,7 @@ A Le Favo nasceu da necessidade de enxergar a operação em um só lugar: o que 
 
 Sou responsável pela idealização do produto e por orientar sua evolução a partir das necessidades da confeitaria. Participei da definição dos fluxos, da prototipação, das decisões de interface e do direcionamento técnico. Revisei as telas em desktop e mobile, acompanhei testes e indiquei correções e refinamentos.
 
-O desenvolvimento foi realizado com assistência de IA. Trabalhei de forma iterativa, descrevendo problemas, avaliando alternativas, validando resultados e ajustando o direcionamento. As tecnologias apresentadas abaixo descrevem a solução construída e os assuntos com os quais tive contato no projeto.
+Utilizei ferramentas de IA para apoiar a implementação e a investigação de problemas, trabalhando de forma iterativa: avaliando alternativas, validando resultados e orientando correções.
 
 ## O que o sistema oferece
 
