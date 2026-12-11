@@ -1,0 +1,21 @@
+{
+  "origem": "Fixture local da aplicação Angular com dados fictícios, dezembro de 2026",
+  "arquivos": [
+    "home-desktop-claro.png",
+    "compras-desktop-claro.png",
+    "receitas-desktop-claro.png",
+    "catalogo-gestao-desktop-claro.png",
+    "home-desktop-chocolate.png",
+    "compras-desktop-chocolate.png",
+    "receitas-desktop-chocolate.png",
+    "catalogo-gestao-desktop-chocolate.png",
+    "home-mobile-claro.png",
+    "compras-mobile-claro.png",
+    "receitas-mobile-claro.png",
+    "catalogo-gestao-mobile-claro.png",
+    "home-mobile-chocolate.png",
+    "compras-mobile-chocolate.png",
+    "receitas-mobile-chocolate.png",
+    "catalogo-gestao-mobile-chocolate.png"
+  ]
+}

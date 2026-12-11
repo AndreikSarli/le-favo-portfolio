@@ -1,0 +1,62 @@
+# Le Favo Gestão
+
+**Angular · TypeScript · PWA · Cloudflare | Produto comercial em evolução**
+
+Uma aplicação de gestão para apoiar a rotina de uma confeitaria, reunindo compras, estoque, receitas, vendas e acompanhamento financeiro em uma experiência adaptada a computador e celular.
+
+Criei a Le Favo Gestão a partir das necessidades da confeitaria da minha esposa. Queria reunir em um só lugar o que comprar, o que preparar, os produtos disponíveis e os resultados das movimentações. Neste portfólio apresento o sistema com documentação e imagens de dados fictícios. O código-fonte é privado.
+
+![Home no desktop, tema Claro](imagens/home-desktop-claro.png)
+
+## Minha participação
+
+Defini as funcionalidades e os fluxos a partir da rotina da confeitaria. Trabalhei na prototipação, nas decisões de interface e no direcionamento técnico. Fui refinando as telas conforme testava a experiência no desktop e no celular.
+
+Usei ferramentas de IA como apoio à implementação e à investigação de problemas, comparando alternativas e validando os ajustes ao longo do desenvolvimento.
+
+## O que o sistema oferece
+
+- **Home operacional** com faturamento, meta, ranking, próximos compromissos, alertas de estoque, mural e disponibilidade do catálogo.
+- **Compras** com lançamentos, itens agrupados, valores estimados e pagos, filtros e detalhes.
+- **Receitas e produtos** com composição, rendimento, custos e apoio à precificação.
+- **Estoque e produção** para consultar insumos e produtos, acompanhar saldos e lotes e registrar movimentos.
+- **Financeiro** com vendas, despesas e relatórios, além de agenda e histórico de alterações.
+- **Favi**, mascote e assistente contextual com ferramentas como timer, calculadora, busca e orientações sobre a área em uso.
+
+## Tecnologias
+
+Angular com componentes standalone, TypeScript, HTML e CSS no frontend. Cloudflare Workers e Durable Objects no backend, Better Auth e login Google para acesso, e Google Sheets como parte do armazenamento dos dados comerciais. A aplicação também possui recursos de PWA e service worker.
+
+## Telas
+
+| Desktop Claro | Mobile Chocolate |
+| --- | --- |
+| ![Home desktop](imagens/home-desktop-claro.png) | ![Home mobile](imagens/home-mobile-chocolate.png) |
+
+| Compras | Receitas |
+| --- | --- |
+| ![Compras desktop](imagens/compras-desktop-claro.png) | ![Receitas mobile](imagens/receitas-mobile-claro.png) |
+
+O diretório [imagens](imagens/) também traz as duas telas nos dois temas e as capturas do catálogo dentro da Gestão. Veja [arquitetura, decisões e limites](docs/ARQUITETURA.md).
+
+## Favi — assistente interativo
+
+O Favi combina animações, orientações contextuais e ferramentas de apoio à operação. As demonstrações abaixo foram gravadas na aplicação real, com dados fictícios, em navegador automatizado.
+
+| Demonstração | Evidência |
+| --- | --- |
+| Movimentação e arraste no desktop | [Vídeo WebM](demonstracoes/desktop-arrastar.webm) |
+| Dicas contextuais em Compras | [Vídeo WebM](demonstracoes/desktop-dicas-compras.webm) |
+| Acesso a Meu dia no mobile | [Vídeo WebM](demonstracoes/mobile-meu-dia.webm) |
+
+[Contexto e limites das gravações](demonstracoes/README.md). Nesta versão, o Favi funciona com orientações contextuais e ferramentas de apoio, sem IA autônoma.
+
+## Qualidade e privacidade
+
+O projeto usa testes automatizados com dados fictícios e validação visual com Playwright. A aplicação controla acesso no servidor e registra operações de escrita. Os exemplos desta vitrine não contêm credenciais nem dados comerciais reais.
+
+Na revisão usada para as capturas, passaram 650 testes automatizados (113 da interface e 537 do servidor). A verificação do pacote conferiu os hashes de 294 recursos. Esses resultados são da validação local com dados fictícios.
+
+## Estado e autoria
+
+Continuo desenvolvendo e refinando as telas e os formulários da aplicação. O código-fonte permanece privado; este portfólio reúne a documentação e as demonstrações.
