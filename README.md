@@ -1,4 +1,4 @@
-# Le Favo Gestão
+# Le Favo — Gestão e Catálogo Digital
 
 **Angular · TypeScript · PWA · Cloudflare | Produto comercial em evolução**
 
@@ -8,13 +8,13 @@ Criei a Le Favo Gestão a partir das necessidades da confeitaria da minha esposa
 
 ![Home no desktop, tema Claro](imagens/home-desktop-claro.png)
 
-## Minha participação
+## Concepção e desenvolvimento
 
 Defini as funcionalidades e os fluxos a partir da rotina da confeitaria. Trabalhei na prototipação, nas decisões de interface e no direcionamento técnico. Fui refinando as telas conforme testava a experiência no desktop e no celular.
 
 Usei ferramentas de IA como apoio à implementação e à investigação de problemas, comparando alternativas e validando os ajustes ao longo do desenvolvimento.
 
-## O que o sistema oferece
+## Le Favo Gestão — funcionalidades
 
 - **Home operacional** com faturamento, meta, ranking, próximos compromissos, alertas de estoque, mural e disponibilidade do catálogo.
 - **Compras** com lançamentos, itens agrupados, valores estimados e pagos, filtros e detalhes.
@@ -56,6 +56,18 @@ O Favi combina animações, orientações contextuais e ferramentas de apoio à 
 O projeto usa testes automatizados com dados fictícios e validação visual com Playwright. A aplicação controla acesso no servidor e registra operações de escrita. Os exemplos desta vitrine não contêm credenciais nem dados comerciais reais.
 
 Na revisão usada para as capturas, passaram 650 testes automatizados (113 da interface e 537 do servidor). A verificação do pacote conferiu os hashes de 294 recursos. Esses resultados são da validação local com dados fictícios.
+
+## Le Favo Catálogo Digital
+
+Produto complementar à Gestão, voltado à experiência de compra dos clientes da confeitaria.
+
+**[Acessar catálogo](https://le-favo-catalogo.pages.dev/) · [Instalar aplicativo PWA](https://le-favo-catalogo.pages.dev/instalar)**
+
+- Interface responsiva com prioridade para dispositivos móveis.
+- Cardápio digital, categorias, sugestões e campanhas sazonais.
+- Detalhes dos produtos, disponibilidade e carrinho.
+- Finalização de pedidos via WhatsApp.
+- Instalação como aplicativo PWA.
 
 ## Estado e autoria
 
