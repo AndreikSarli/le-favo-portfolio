@@ -72,3 +72,31 @@ Produto complementar à Gestão, voltado à experiência de compra dos clientes 
 ## Estado e autoria
 
 Continuo desenvolvendo e refinando as telas e os formulários da aplicação. O código-fonte permanece privado; este portfólio reúne a documentação e as demonstrações.
+
+
+## Galeria — Le Favo Catálogo Digital
+
+### Desktop
+
+<img src="desktop-carrinho.png" alt="desktop carrinho" width="800">
+<img src="desktop-catalogo.png" alt="desktop catalogo" width="800">
+<img src="desktop-home.png" alt="desktop home" width="800">
+<img src="desktop-produto-opcoes.png" alt="desktop produto opcoes" width="800">
+<img src="desktop-produto.png" alt="desktop produto" width="800">
+
+### Mobile
+
+<img src="mobile-agendamento.png" alt="mobile agendamento" width="240">
+<img src="mobile-cardapio-natal.png" alt="mobile cardapio natal" width="240">
+<img src="mobile-carrinho.png" alt="mobile carrinho" width="240">
+<img src="mobile-cuidados-transporte.png" alt="mobile cuidados transporte" width="240">
+<img src="mobile-destaques.png" alt="mobile destaques" width="240">
+<img src="mobile-entrega.png" alt="mobile entrega" width="240">
+<img src="mobile-feedback-adicao.png" alt="mobile feedback adicao" width="240">
+<img src="mobile-filtros.png" alt="mobile filtros" width="240">
+<img src="mobile-home.png" alt="mobile home" width="240">
+<img src="mobile-informacoes-loja.png" alt="mobile informacoes loja" width="240">
+<img src="mobile-instalacao-pwa.png" alt="mobile instalacao pwa" width="240">
+<img src="mobile-pagamento.png" alt="mobile pagamento" width="240">
+<img src="mobile-produto-opcoes.png" alt="mobile produto opcoes" width="240">
+<img src="mobile-produto.png" alt="mobile produto" width="240">
