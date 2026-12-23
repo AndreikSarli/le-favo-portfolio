@@ -1,6 +1,61 @@
 # Le Favo — Gestão e Catálogo Digital
 
-**Angular · TypeScript · PWA · Cloudflare | Produto comercial em evolução**
+Dois produtos autorais concebidos a partir da rotina de uma confeitaria real.
+
+[Catálogo publicado](#le-favo-catálogo-digital) · [Gestão em desenvolvimento](#le-favo-gestão)
+
+## Le Favo Catálogo Digital
+
+*Da descoberta dos sabores à realização do pedido.*
+
+Aplicação comercial publicada, voltada à experiência de compra dos clientes da confeitaria. Desenvolvida com HTML, CSS e JavaScript, hospedada no Cloudflare Pages. A disponibilidade pode ser controlada pela Gestão por meio de API; as aplicações têm implantações separadas.
+
+**[Acessar catálogo](https://le-favo-catalogo.pages.dev/) · [Instalar aplicativo PWA](https://le-favo-catalogo.pages.dev/instalar)**
+
+- Interface responsiva com prioridade para dispositivos móveis.
+- Cardápio digital, categorias, sugestões e campanhas sazonais.
+- Detalhes dos produtos, disponibilidade e carrinho.
+- Finalização de pedidos via WhatsApp.
+- Instalação como aplicativo PWA.
+
+## Galeria — Le Favo Catálogo Digital
+
+### Experiência mobile em destaque
+
+<p><img src="le-favo-catalogo.pages.dev_%28iPhone%2016%29.png" width="300" alt="Catálogo no iPhone 16"> <img src="le-favo-catalogo.pages.dev_%28iPhone%2016%29%20%281%29.png" width="300" alt="Experiência mobile do catálogo"></p>
+
+<details>
+<summary>Galeria completa do catálogo</summary>
+
+### Desktop
+
+<img src="desktop-carrinho.png" alt="desktop carrinho" width="800">
+<img src="desktop-catalogo.png" alt="desktop catalogo" width="800">
+<img src="desktop-home.png" alt="desktop home" width="800">
+<img src="desktop-produto-opcoes.png" alt="desktop produto opcoes" width="800">
+<img src="desktop-produto.png" alt="desktop produto" width="800">
+
+### Mobile
+
+<img src="mobile-agendamento.png" alt="mobile agendamento" width="240">
+<img src="mobile-cardapio-natal.png" alt="mobile cardapio natal" width="240">
+<img src="mobile-carrinho.png" alt="mobile carrinho" width="240">
+<img src="mobile-cuidados-transporte.png" alt="mobile cuidados transporte" width="240">
+<img src="mobile-destaques.png" alt="mobile destaques" width="240">
+<img src="mobile-entrega.png" alt="mobile entrega" width="240">
+<img src="mobile-feedback-adicao.png" alt="mobile feedback adicao" width="240">
+<img src="mobile-filtros.png" alt="mobile filtros" width="240">
+<img src="mobile-informacoes-loja.png" alt="mobile informacoes loja" width="240">
+<img src="mobile-instalacao-pwa.png" alt="mobile instalacao pwa" width="240">
+<img src="mobile-pagamento.png" alt="mobile pagamento" width="240">
+<img src="mobile-produto-opcoes.png" alt="mobile produto opcoes" width="240">
+<img src="mobile-produto.png" alt="mobile produto" width="240">
+
+</details>
+
+## Le Favo Gestão
+
+*Gestão que acompanha a rotina de quem transforma ingredientes em negócios.*
 
 Uma aplicação de gestão para apoiar a rotina de uma confeitaria, reunindo compras, estoque, receitas, vendas e acompanhamento financeiro em uma experiência adaptada a computador e celular.
 
@@ -11,8 +66,6 @@ Criei a Le Favo Gestão a partir das necessidades da confeitaria da minha esposa
 ## Concepção e desenvolvimento
 
 Defini as funcionalidades e os fluxos a partir da rotina da confeitaria. Trabalhei na prototipação, nas decisões de interface e no direcionamento técnico. Fui refinando as telas conforme testava a experiência no desktop e no celular.
-
-Usei ferramentas de IA como apoio à implementação e à investigação de problemas, comparando alternativas e validando os ajustes ao longo do desenvolvimento.
 
 ## Le Favo Gestão — funcionalidades
 
@@ -57,49 +110,7 @@ O projeto usa testes automatizados com dados fictícios e validação visual com
 
 Na revisão usada para as capturas, passaram 650 testes automatizados (113 da interface e 537 do servidor). A verificação do pacote conferiu os hashes de 294 recursos. Esses resultados são da validação local com dados fictícios.
 
-## Le Favo Catálogo Digital
-
-Produto complementar à Gestão, voltado à experiência de compra dos clientes da confeitaria.
-
-**[Acessar catálogo](https://le-favo-catalogo.pages.dev/) · [Instalar aplicativo PWA](https://le-favo-catalogo.pages.dev/instalar)**
-
-- Interface responsiva com prioridade para dispositivos móveis.
-- Cardápio digital, categorias, sugestões e campanhas sazonais.
-- Detalhes dos produtos, disponibilidade e carrinho.
-- Finalização de pedidos via WhatsApp.
-- Instalação como aplicativo PWA.
 
 ## Estado e autoria
 
-Continuo desenvolvendo e refinando as telas e os formulários da aplicação. O código-fonte permanece privado; este portfólio reúne a documentação e as demonstrações.
-
-
-## Galeria — Le Favo Catálogo Digital
-
-### Experiência mobile em destaque
-
-<p><img src="le-favo-catalogo.pages.dev_%28iPhone%2016%29.png" width="300" alt="Catálogo no iPhone 16"> <img src="le-favo-catalogo.pages.dev_%28iPhone%2016%29%20%281%29.png" width="300" alt="Experiência mobile do catálogo"></p>
-
-### Desktop
-
-<img src="desktop-carrinho.png" alt="desktop carrinho" width="800">
-<img src="desktop-catalogo.png" alt="desktop catalogo" width="800">
-<img src="desktop-home.png" alt="desktop home" width="800">
-<img src="desktop-produto-opcoes.png" alt="desktop produto opcoes" width="800">
-<img src="desktop-produto.png" alt="desktop produto" width="800">
-
-### Mobile
-
-<img src="mobile-agendamento.png" alt="mobile agendamento" width="240">
-<img src="mobile-cardapio-natal.png" alt="mobile cardapio natal" width="240">
-<img src="mobile-carrinho.png" alt="mobile carrinho" width="240">
-<img src="mobile-cuidados-transporte.png" alt="mobile cuidados transporte" width="240">
-<img src="mobile-destaques.png" alt="mobile destaques" width="240">
-<img src="mobile-entrega.png" alt="mobile entrega" width="240">
-<img src="mobile-feedback-adicao.png" alt="mobile feedback adicao" width="240">
-<img src="mobile-filtros.png" alt="mobile filtros" width="240">
-<img src="mobile-informacoes-loja.png" alt="mobile informacoes loja" width="240">
-<img src="mobile-instalacao-pwa.png" alt="mobile instalacao pwa" width="240">
-<img src="mobile-pagamento.png" alt="mobile pagamento" width="240">
-<img src="mobile-produto-opcoes.png" alt="mobile produto opcoes" width="240">
-<img src="mobile-produto.png" alt="mobile produto" width="240">
+Catálogo publicado; Gestão em desenvolvimento. Andreik Costa dos Santos El Sarli — concepção e desenvolvimento. Os códigos-fonte permanecem privados.
