@@ -76,6 +76,10 @@ Continuo desenvolvendo e refinando as telas e os formulários da aplicação. O 
 
 ## Galeria — Le Favo Catálogo Digital
 
+### Experiência mobile em destaque
+
+<p><img src="le-favo-catalogo.pages.dev_%28iPhone%2016%29.png" width="300" alt="Catálogo no iPhone 16"> <img src="le-favo-catalogo.pages.dev_%28iPhone%2016%29%20%281%29.png" width="300" alt="Experiência mobile do catálogo"></p>
+
 ### Desktop
 
 <img src="desktop-carrinho.png" alt="desktop carrinho" width="800">
@@ -94,7 +98,6 @@ Continuo desenvolvendo e refinando as telas e os formulários da aplicação. O 
 <img src="mobile-entrega.png" alt="mobile entrega" width="240">
 <img src="mobile-feedback-adicao.png" alt="mobile feedback adicao" width="240">
 <img src="mobile-filtros.png" alt="mobile filtros" width="240">
-<img src="mobile-home.png" alt="mobile home" width="240">
 <img src="mobile-informacoes-loja.png" alt="mobile informacoes loja" width="240">
 <img src="mobile-instalacao-pwa.png" alt="mobile instalacao pwa" width="240">
 <img src="mobile-pagamento.png" alt="mobile pagamento" width="240">
