@@ -6,6 +6,8 @@ Dois produtos autorais concebidos a partir da rotina de uma confeitaria real.
 
 ## Le Favo Catálogo Digital
 
+![Le Favo Catálogo](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/ed50ec19b29a53960c877c678f9497d5f2cb2d41/assets/Le-Favo-Catalogo-v3.png)
+
 *Da descoberta dos sabores à realização do pedido.*
 
 Aplicação comercial publicada, voltada à experiência de compra dos clientes da confeitaria. Desenvolvida com HTML, CSS e JavaScript, hospedada no Cloudflare Pages. A disponibilidade pode ser controlada pela Gestão por meio de API; as aplicações têm implantações separadas.
@@ -54,6 +56,8 @@ Aplicação comercial publicada, voltada à experiência de compra dos clientes 
 </details>
 
 ## Le Favo Gestão
+
+![Le Favo Gestão](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/ed50ec19b29a53960c877c678f9497d5f2cb2d41/assets/Le-Favo-Gestao-v6.png)
 
 *Gestão que acompanha a rotina de quem transforma ingredientes em negócios.*
 
